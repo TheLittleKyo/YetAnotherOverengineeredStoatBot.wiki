@@ -10,7 +10,7 @@
 
 - **Local-only dashboard** — the dashboard and every editor it hosts bind to `127.0.0.1` and have no login. Requests must carry a loopback `Host` header (DNS-rebinding guard) and mutating requests must be same-origin (CSRF guard).
 
-  > ⚠️ Do **not** bind it to `0.0.0.0` or put it behind a plain reverse proxy. To reach it from another machine, use a [[Share Links|Share Link]], which is token-authenticated.
+  > ⚠️ Do **not** bind it to `0.0.0.0` or put it behind a plain reverse proxy. To reach it from another machine, use a [[Share Links|Share Links]], which is token-authenticated.
 
 - **Graceful shutdown** — SIGINT/SIGTERM close the editor HTTP servers, log out from Stoat, and force-exit after 6 seconds if anything hangs.
 
