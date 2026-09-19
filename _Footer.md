@@ -1,0 +1,1 @@
+🦦 **YetAnotherOverengineeredStoatBot** · [Repository](https://github.com/TheLittleKyo/YetAnotherOverengineeredStoatBot) · Licensed under [GPL-3.0](https://github.com/TheLittleKyo/YetAnotherOverengineeredStoatBot/blob/main/LICENSE)
